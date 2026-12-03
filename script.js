@@ -232,27 +232,31 @@ document.addEventListener('DOMContentLoaded', () => {
     `,
     projects: `
       <div class="terminal-output">
-        <strong style="color:var(--accent-cyan);">1. UniConnect - University Event Management Platform</strong><br>
+        <strong style="color:var(--accent-cyan);">1. QR Studio - Professional QR Code Generator &amp; Designer</strong><br>
+        &nbsp;&nbsp;Stack: Next.js 14, React 18, TypeScript, Tailwind CSS, Zustand, Tauri 2 (Rust), IndexedDB<br>
+        &nbsp;&nbsp;Privacy-first offline web &amp; Windows desktop studio with real-time jsQR optical verification, 25 templates, and batch Print Studio.<br><br>
+
+        <strong style="color:var(--accent-cyan);">2. UniConnect - University Event Management Platform</strong><br>
         &nbsp;&nbsp;Stack: Node.js, Express, ReactJS, MongoDB, Tailwind, Google Gemini AI<br>
         &nbsp;&nbsp;Event logistics platform featuring Gemini AI OCR for bank slip verification &amp; ticketing.<br><br>
         
-        <strong style="color:var(--accent-cyan);">2. EduReserve - Smart Campus Resource Management</strong><br>
+        <strong style="color:var(--accent-cyan);">3. EduReserve - Smart Campus Resource Management</strong><br>
         &nbsp;&nbsp;Stack: Java, Spring Boot, ReactJS, MySQL, Google OAuth2, QR Verification<br>
         &nbsp;&nbsp;Resource reservation platform for lab &amp; hall logistics with role permissions.<br><br>
         
-        <strong style="color:var(--accent-cyan);">3. Yala Safari Sri Lanka - Safari Tour &amp; Booking Platform</strong><br>
+        <strong style="color:var(--accent-cyan);">4. Yala Safari Sri Lanka - Safari Tour &amp; Booking Platform</strong><br>
         &nbsp;&nbsp;Stack: HTML5/CSS3, JavaScript, Supabase, PostgreSQL, Vercel<br>
         &nbsp;&nbsp;Official wildlife jeep safari booking website with real-time tour reservation portal.<br><br>
         
-        <strong style="color:var(--accent-cyan);">4. FinTrack - Android Personal Finance Tracking App</strong><br>
+        <strong style="color:var(--accent-cyan);">5. FinTrack - Android Personal Finance Tracking App</strong><br>
         &nbsp;&nbsp;Stack: Kotlin, Android SDK, Jetpack Navigation, ViewBinding, Material 3<br>
         &nbsp;&nbsp;Native Android application for tracking daily income/expenses &amp; category budgets.<br><br>
         
-        <strong style="color:var(--accent-cyan);">5. E-Commerce System - Microservices Retail Platform</strong><br>
+        <strong style="color:var(--accent-cyan);">6. E-Commerce System - Microservices Retail Platform</strong><br>
         &nbsp;&nbsp;Stack: Node.js, Express, ReactJS, MongoDB, Docker, GitHub Actions<br>
         &nbsp;&nbsp;Scalable storefront platform with containerized services and CI/CD pipelines.<br><br>
         
-        <strong style="color:var(--accent-cyan);">6. Personal Developer Portfolio - Bento Grid Website</strong><br>
+        <strong style="color:var(--accent-cyan);">7. Personal Developer Portfolio - Bento Grid Website</strong><br>
         &nbsp;&nbsp;Stack: HTML5, CSS3, JavaScript, EmailJS, GitHub Pages<br>
         &nbsp;&nbsp;Modern developer portfolio with interactive CLI terminal and automated inquiries.
       </div>
@@ -508,5 +512,53 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+
+  /* ==========================================================================
+     10. Project Case Study Modal
+     ========================================================================== */
+  const modalTriggers = document.querySelectorAll('[data-modal-target]');
+  let activeModal = null;
+  let lastTriggerEl = null;
+
+  const openModal = (modal, triggerEl) => {
+    if (!modal) return;
+    activeModal = modal;
+    lastTriggerEl = triggerEl || null;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+
+    const closeBtn = modal.querySelector('.modal-close-btn');
+    if (closeBtn) closeBtn.focus();
+  };
+
+  const closeModal = () => {
+    if (!activeModal) return;
+    activeModal.classList.remove('open');
+    activeModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
+    if (lastTriggerEl) lastTriggerEl.focus();
+    activeModal = null;
+    lastTriggerEl = null;
+  };
+
+  modalTriggers.forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const targetId = trigger.getAttribute('data-modal-target');
+      const modal = targetId ? document.getElementById(targetId) : null;
+      openModal(modal, trigger);
+    });
+  });
+
+  document.querySelectorAll('.case-study-modal [data-modal-close]').forEach(el => {
+    el.addEventListener('click', closeModal);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && activeModal) {
+      closeModal();
+    }
+  });
 
 });

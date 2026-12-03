@@ -28,7 +28,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="favicon.png?v=5">
 
   <!-- Main Stylesheet with Cache Buster -->
-  <link rel="stylesheet" href="styles.css?v=3.6">
+  <link rel="stylesheet" href="styles.css?v=3.7">
 
   <style>
     /* Critical Header Layout (Guaranteed Zero FOUC & Cache-Proof) */
@@ -276,10 +276,10 @@
       <!-- Clean Inline Metrics Row (Seamless Strip) -->
       <div class="hero-metrics-strip">
         <div class="metric-item">
-          <div class="metric-number">6+</div>
+          <div class="metric-number">7+</div>
           <div class="metric-info">
             <span class="metric-title">Shipped Projects</span>
-            <span class="metric-desc">Web Systems &amp; Mobile Apps</span>
+            <span class="metric-desc">Web, Desktop &amp; Mobile Apps</span>
           </div>
         </div>
         <div class="metric-divider"></div>
@@ -395,6 +395,7 @@
         <div class="filter-tabs">
           <button class="filter-btn active" data-filter="all">All Projects</button>
           <button class="filter-btn" data-filter="web">Web &amp; Full-Stack</button>
+          <button class="filter-btn" data-filter="desktop">Desktop Apps</button>
           <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
           <button class="filter-btn" data-filter="java">Java &amp; Spring Boot</button>
           <button class="filter-btn" data-filter="node">Node.js &amp; ReactJS</button>
@@ -403,6 +404,47 @@
 
       <!-- Projects Grid -->
       <div class="projects-grid" id="projects-grid">
+
+        <!-- Project 0: QR Studio -->
+        <article class="project-card" data-category="web desktop node" id="project-qrstudio">
+          <div class="project-card-inner">
+            <div class="project-top-row">
+              <span class="project-badge-pill badge-desktop">Web &amp; Desktop App</span>
+            </div>
+            <h3 class="project-title">QR Studio</h3>
+            <p class="project-desc">
+              Privacy-first, offline-capable web and Windows desktop application for designing, optically verifying, and batch-printing production-grade custom QR codes.
+            </p>
+            <ul class="project-bullets-small">
+              <li>8-tab interactive designer with 7 payload types, 8 dot styles, gradients, frames, logos &amp; 40-step Undo/Redo</li>
+              <li>Real-time optical scanability engine (jsQR &amp; colord) verifying pixel decoding, contrast &amp; quiet-zone safety</li>
+              <li>Offline IndexedDB library with 25 templates, batch Print Studio (4K PNG, SVG, JPG, PDF) &amp; Tauri 2 Windows installers</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-chip">Next.js 14</span>
+              <span class="tech-chip">React 18</span>
+              <span class="tech-chip">TypeScript</span>
+              <span class="tech-chip">Tailwind CSS</span>
+              <span class="tech-chip">Zustand</span>
+              <span class="tech-chip">Tauri 2</span>
+              <span class="tech-chip">Rust</span>
+              <span class="tech-chip">IndexedDB</span>
+              <span class="tech-chip">Canvas/SVG</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-qrstudio-case-study" data-modal-target="qrstudio-modal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                View Case Study
+              </button>
+            </div>
+          </div>
+        </article>
         
         <!-- Project 1: UniConnect -->
         <article class="project-card" data-category="web node" id="project-uniconnect">
@@ -621,6 +663,135 @@
       </div>
     </div>
   </section>
+
+  <!-- QR Studio Case Study Modal -->
+  <div class="case-study-modal" id="qrstudio-modal" role="dialog" aria-modal="true" aria-labelledby="qrstudio-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div class="modal-header-meta">
+          <div class="modal-badges">
+            <span class="project-badge-pill badge-desktop">Web &amp; Desktop App</span>
+            <span class="project-badge-pill badge-live">52 Automated Tests</span>
+          </div>
+          <h3 class="modal-title" id="qrstudio-modal-title">QR Studio &mdash; Professional QR Code Generator &amp; Designer</h3>
+          <p class="modal-subtitle">Privacy-first, offline-capable web workspace and standalone Windows desktop app built with Next.js 14, React 18, TypeScript, Tailwind CSS, Zustand, and Tauri 2.</p>
+        </div>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="Close case study modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4 class="modal-section-heading">Overview</h4>
+          <p class="modal-text">
+            Most QR code generators force users into rigid black-and-white squares or lock styling, templates, and vector downloads behind paid SaaS subscriptions and server tracking. QR Studio is a commercial-grade, 100% client-side QR design workspace and standalone Windows desktop app that gives creators full visual control while mathematically and optically guaranteeing every customized QR code remains scannable.
+          </p>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="modal-section-heading">Key Features</h4>
+          <div class="modal-feature-grid">
+            <div class="modal-feature-card">
+              <h5>8-Tab Interactive QR Designer (<code>/designer</code>)</h5>
+              <ul class="project-bullets-small">
+                <li><strong>7 QR Payload Types:</strong> URL/Website, Wi-Fi Credentials, Digital Contact (vCard), Plain Text, Email, Phone, and SMS.</li>
+                <li><strong>Deep Visual Styling:</strong> 8 dot pattern styles (square, dots, rounded, extra-rounded, classy, classy-rounded, smooth, custom), customizable corner squares and eye dots, solid/linear/radial gradients, brand logo overlays, decorative frames/banners, custom typography layers, and image/gradient backgrounds with a protected backing card option.</li>
+                <li><strong>Pro Editing UX:</strong> 40-step Undo/Redo history stack, zoomable multi-background preview (checkerboard, light, dark, mockup), and full keyboard shortcuts (<code>Ctrl+S</code>, <code>Ctrl+Shift+S</code>, <code>Ctrl+E</code>, <code>Ctrl+N</code>, <code>Ctrl+Z</code>).</li>
+              </ul>
+            </div>
+
+            <div class="modal-feature-card">
+              <h5>Real-Time Optical Scanability Engine</h5>
+              <ul class="project-bullets-small">
+                <li>Runs live pixel-level decoding via <code>jsQR</code> directly on the rendered canvas to confirm the exported payload matches the input data bit-for-bit.</li>
+                <li>Calculates visual contrast ratios (<code>colord</code>), evaluates quiet-zone margins, warns on oversized logos, and factors in Error Correction Levels (L, M, Q, H).</li>
+              </ul>
+            </div>
+
+            <div class="modal-feature-card">
+              <h5>Multi-Design Library &amp; Template Gallery (<code>/</code>, <code>/designs</code>)</h5>
+              <ul class="project-bullets-small">
+                <li>Local project management persisted offline via IndexedDB (<code>idb-keyval</code>) with <code>localStorage</code> fallback and JSON backup import/export.</li>
+                <li>Collision-safe auto-naming, Save As Copy, Duplicate, Rename, Favorites, Search, Sorting, and Grid/List views.</li>
+                <li>25 built-in templates spanning 10 industry categories (Business, Restaurant &amp; Cafe, Social Media, Marketing &amp; Retail, Events &amp; Tickets, Personal &amp; Contact, Hospitality &amp; Travel, Real Estate, Education &amp; Campus, Simple &amp; Minimal) plus user-saved brand presets.</li>
+              </ul>
+            </div>
+
+            <div class="modal-feature-card">
+              <h5>Batch Print Studio &amp; Desktop Packaging (<code>/print</code>)</h5>
+              <ul class="project-bullets-small">
+                <li>Export up to 4K PNG (4096&times;4096px), JPG, lossless SVG vectors, and print-ready PDFs (<code>jsPDF</code> / <code>html2canvas</code>).</li>
+                <li>Repeatable multi-grid print sheets (up to 4&times;4 copies per page) with optional crop marks and A4, A5, Business Card, and Square Sticker layouts.</li>
+                <li>Statically exported (<code>next build</code> with <code>output: 'export'</code>) and bundled via Tauri 2 with native OS file-save dialogs (<code>@tauri-apps/plugin-dialog</code>, <code>@tauri-apps/plugin-fs</code>) into standalone Windows NSIS (<code>.exe</code>) and MSI installers.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="modal-section-heading">Technical Highlights &amp; Engineering Challenges Solved</h4>
+          <ul class="project-bullets-small">
+            <li><strong>Zero-Backend Privacy Architecture:</strong> Every step&mdash;QR matrix generation (<code>qr-code-styling</code>), custom frame/text compositing onto high-DPI HTML5 Canvas, optical <code>jsQR</code> verification, and PDF generation&mdash;runs strictly on the user's device without telemetry or network calls.</li>
+            <li><strong>Defensive Design Normalization:</strong> Built a canonical schema normalizer (<code>normalizeQRDesign</code>) across state updates, JSON imports, and templates to ensure missing or partial nested options (like <code>imageOptions</code>, gradients, or frames) never cause runtime rendering crashes.</li>
+            <li><strong>Automated Verification:</strong> Backed by 52 automated tests across 13 suites (<code>node --test</code>) validating payload formatters, contrast/margin safety math, renderer normalization edge cases, and multi-design CRUD isolation.</li>
+          </ul>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="modal-section-heading">Tech Stack Summary</h4>
+          <div class="modal-table-wrap">
+            <table class="modal-tech-table">
+              <thead>
+                <tr>
+                  <th>Layer</th>
+                  <th>Technologies</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Frontend Framework</td>
+                  <td>Next.js 14 (App Router, Static Export), React 18, TypeScript 5</td>
+                </tr>
+                <tr>
+                  <td>Styling &amp; UI</td>
+                  <td>Tailwind CSS 3, Lucide Icons, Dark/Light Theme</td>
+                </tr>
+                <tr>
+                  <td>State Management</td>
+                  <td>Zustand (with 40-step Undo/Redo stack)</td>
+                </tr>
+                <tr>
+                  <td>QR &amp; Optical Engine</td>
+                  <td><code>qr-code-styling</code>, <code>jsqr</code>, <code>colord</code>, HTML5 Canvas</td>
+                </tr>
+                <tr>
+                  <td>Export &amp; Print</td>
+                  <td><code>jspdf</code>, <code>html2canvas</code>, SVG serialization</td>
+                </tr>
+                <tr>
+                  <td>Storage</td>
+                  <td>IndexedDB (<code>idb-keyval</code>), <code>localStorage</code> fallback, JSON backup</td>
+                </tr>
+                <tr>
+                  <td>Desktop &amp; Packaging</td>
+                  <td>Tauri 2, Rust, <code>@tauri-apps/plugin-dialog</code>, <code>@tauri-apps/plugin-fs</code>, NSIS &amp; WiX/MSI</td>
+                </tr>
+                <tr>
+                  <td>Testing</td>
+                  <td>Node.js Native Test Runner (<code>node --test</code> &mdash; 52 tests / 13 suites)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Skills Section (Fluid Categorized Layout) -->
   <section id="skills">
