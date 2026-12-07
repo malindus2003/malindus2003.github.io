@@ -236,27 +236,31 @@ document.addEventListener('DOMContentLoaded', () => {
         &nbsp;&nbsp;Stack: Next.js 14, React 18, TypeScript, Tailwind CSS, Zustand, Tauri 2 (Rust), IndexedDB<br>
         &nbsp;&nbsp;Privacy-first offline web &amp; Windows desktop studio with real-time jsQR optical verification, 25 templates, and batch Print Studio.<br><br>
 
-        <strong style="color:var(--accent-cyan);">2. UniConnect - University Event Management Platform</strong><br>
+        <strong style="color:var(--accent-cyan);">2. GreenPulse - Smart AI-Powered IoT Plant Care &amp; Monitoring</strong><br>
+        &nbsp;&nbsp;Stack: ESP32 (C++/Arduino), AWS IoT Core, MQTTS (TLS 8883), Node-RED, LLM Diagnostics, Weather API<br>
+        &nbsp;&nbsp;Edge-to-cloud IoT ecosystem with soil/env/light/water-level sensors, OLED UI, RGB LED, automated pump &amp; AI care diagnostics.<br><br>
+
+        <strong style="color:var(--accent-cyan);">3. UniConnect - University Event Management Platform</strong><br>
         &nbsp;&nbsp;Stack: Node.js, Express, ReactJS, MongoDB, Tailwind, Google Gemini AI<br>
         &nbsp;&nbsp;Event logistics platform featuring Gemini AI OCR for bank slip verification &amp; ticketing.<br><br>
         
-        <strong style="color:var(--accent-cyan);">3. EduReserve - Smart Campus Resource Management</strong><br>
+        <strong style="color:var(--accent-cyan);">4. EduReserve - Smart Campus Resource Management</strong><br>
         &nbsp;&nbsp;Stack: Java, Spring Boot, ReactJS, MySQL, Google OAuth2, QR Verification<br>
         &nbsp;&nbsp;Resource reservation platform for lab &amp; hall logistics with role permissions.<br><br>
         
-        <strong style="color:var(--accent-cyan);">4. Yala Safari Sri Lanka - Safari Tour &amp; Booking Platform</strong><br>
+        <strong style="color:var(--accent-cyan);">5. Yala Safari Sri Lanka - Safari Tour &amp; Booking Platform</strong><br>
         &nbsp;&nbsp;Stack: HTML5/CSS3, JavaScript, Supabase, PostgreSQL, Vercel<br>
         &nbsp;&nbsp;Official wildlife jeep safari booking website with real-time tour reservation portal.<br><br>
         
-        <strong style="color:var(--accent-cyan);">5. FinTrack - Android Personal Finance Tracking App</strong><br>
+        <strong style="color:var(--accent-cyan);">6. FinTrack - Android Personal Finance Tracking App</strong><br>
         &nbsp;&nbsp;Stack: Kotlin, Android SDK, Jetpack Navigation, ViewBinding, Material 3<br>
         &nbsp;&nbsp;Native Android application for tracking daily income/expenses &amp; category budgets.<br><br>
         
-        <strong style="color:var(--accent-cyan);">6. E-Commerce System - Microservices Retail Platform</strong><br>
+        <strong style="color:var(--accent-cyan);">7. E-Commerce System - Microservices Retail Platform</strong><br>
         &nbsp;&nbsp;Stack: Node.js, Express, ReactJS, MongoDB, Docker, GitHub Actions<br>
         &nbsp;&nbsp;Scalable storefront platform with containerized services and CI/CD pipelines.<br><br>
         
-        <strong style="color:var(--accent-cyan);">7. Personal Developer Portfolio - Bento Grid Website</strong><br>
+        <strong style="color:var(--accent-cyan);">8. Personal Developer Portfolio - Bento Grid Website</strong><br>
         &nbsp;&nbsp;Stack: HTML5, CSS3, JavaScript, EmailJS, GitHub Pages<br>
         &nbsp;&nbsp;Modern developer portfolio with interactive CLI terminal and automated inquiries.
       </div>
@@ -268,7 +272,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <span style="color:var(--accent-purple); font-weight:700;">[Backend &amp; Cloud]</span> Spring Boot, Node.js, Express.js, Supabase, RESTful APIs<br><br>
         <span style="color:var(--accent-purple); font-weight:700;">[Databases]</span> PostgreSQL, MongoDB, MySQL, Database Modeling<br><br>
         <span style="color:var(--accent-purple); font-weight:700;">[DevOps &amp; Tools]</span> Git, GitHub, Docker, CI/CD, GitHub Actions, Postman<br><br>
-        <span style="color:var(--accent-purple); font-weight:700;">[Integrations]</span> Google Gemini AI, Cloudinary, JWT, OAuth2, EmailJS
+        <span style="color:var(--accent-purple); font-weight:700;">[Cloud, IoT &amp; Integrations]</span> AWS IoT Core, MQTT (TLS), Node-RED, ESP32, Google Gemini AI, Cloudinary, JWT, OAuth2, EmailJS
       </div>
     `,
     contact: `

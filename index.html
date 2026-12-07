@@ -28,7 +28,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="favicon.png?v=5">
 
   <!-- Main Stylesheet with Cache Buster -->
-  <link rel="stylesheet" href="styles.css?v=3.7">
+  <link rel="stylesheet" href="styles.css?v=3.8">
 
   <style>
     /* Critical Header Layout (Guaranteed Zero FOUC & Cache-Proof) */
@@ -276,10 +276,10 @@
       <!-- Clean Inline Metrics Row (Seamless Strip) -->
       <div class="hero-metrics-strip">
         <div class="metric-item">
-          <div class="metric-number">7+</div>
+          <div class="metric-number">8+</div>
           <div class="metric-info">
             <span class="metric-title">Shipped Projects</span>
-            <span class="metric-desc">Web, Desktop &amp; Mobile Apps</span>
+            <span class="metric-desc">Web, IoT, Desktop &amp; Mobile</span>
           </div>
         </div>
         <div class="metric-divider"></div>
@@ -399,6 +399,7 @@
           <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
           <button class="filter-btn" data-filter="java">Java &amp; Spring Boot</button>
           <button class="filter-btn" data-filter="node">Node.js &amp; ReactJS</button>
+          <button class="filter-btn" data-filter="iot">IoT &amp; Cloud AI</button>
         </div>
       </div>
 
@@ -441,6 +442,45 @@
                   <polyline points="10 9 9 9 8 9"></polyline>
                 </svg>
                 View Case Study
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 1: GreenPulse -->
+        <article class="project-card" data-category="iot web" id="project-greenpulse">
+          <div class="project-card-inner">
+            <div class="project-top-row">
+              <span class="project-badge-pill badge-live">IoT &amp; Cloud AI</span>
+            </div>
+            <h3 class="project-title">GreenPulse 🌱</h3>
+            <p class="project-desc">
+              Smart AI-powered edge-to-cloud IoT plant care and monitoring ecosystem built on ESP32, AWS IoT Core (MQTTS), live weather forecasts, LLMs, and Node-RED.
+            </p>
+            <ul class="project-bullets-small">
+              <li>ESP32 non-blocking C++ firmware sensing soil moisture, temp/humidity (DHT22/BME280), sunlight (LDR) &amp; reservoir water level with OLED UI, RGB LED &amp; relay water pump</li>
+              <li>Secure MQTT over TLS (Port 8883) to AWS IoT Core with X.509 certificates across a structured 7-topic hierarchy (<code>greenpulse/device01/*</code>)</li>
+              <li>Cloud backend integrating LLM plant diagnostics &amp; live weather correlation with automated irrigation schedules and real-time Node-RED dashboards</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="tech-chip">ESP32</span>
+              <span class="tech-chip">C++ / Arduino</span>
+              <span class="tech-chip">AWS IoT Core</span>
+              <span class="tech-chip">MQTTS (TLS)</span>
+              <span class="tech-chip">Node-RED</span>
+              <span class="tech-chip">LLM AI</span>
+              <span class="tech-chip">Weather API</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-greenpulse-case-study" data-modal-target="greenpulse-modal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                View Project Details
               </button>
             </div>
           </div>
@@ -793,6 +833,266 @@
     </div>
   </div>
 
+  <!-- GreenPulse Project Details Modal -->
+  <div class="case-study-modal" id="greenpulse-modal" role="dialog" aria-modal="true" aria-labelledby="greenpulse-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div class="modal-header-meta">
+          <div class="modal-badges">
+            <span class="project-badge-pill badge-live">IoT &amp; Cloud AI</span>
+            <span class="project-badge-pill">ESP32 + AWS IoT Core</span>
+            <span class="project-badge-pill badge-indigo">MQTTS / Node-RED</span>
+          </div>
+          <h3 class="modal-title" id="greenpulse-modal-title">GreenPulse 🌱 &mdash; Smart AI-Powered IoT Plant Care &amp; Monitoring System</h3>
+          <p class="modal-subtitle">Intelligent edge-to-cloud IoT plant monitoring and automated care ecosystem built with ESP32, MQTT over TLS (AWS IoT Core), live weather forecasts, LLM diagnostics, and Node-RED.</p>
+        </div>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="Close GreenPulse project details modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- 1. Overview -->
+        <div class="modal-section">
+          <h4 class="modal-section-heading">1. What is GreenPulse?</h4>
+          <p class="modal-text">
+            GreenPulse is an intelligent, edge-to-cloud IoT plant monitoring and automated care ecosystem. Built around the ESP32 microcontroller, GreenPulse continuously senses soil moisture, ambient temperature, humidity, and sunlight conditions. It transmits telemetry securely via MQTT over TLS to AWS IoT Core, where a cloud backend integrates live weather forecasts and Large Language Models (LLMs) to provide actionable plant health diagnostics, automated irrigation schedules, and interactive visual dashboards via Node-RED.
+          </p>
+        </div>
+
+        <!-- 2. System Architecture & Hardware -->
+        <div class="modal-section">
+          <h4 class="modal-section-heading">2. Project Architecture</h4>
+          <pre class="modal-diagram-pre">                                  ┌────────────────────────────────────────┐
+                                  │           AWS IoT Core (MQTTS)         │
+                                  └───────────────┬────────────────────────┘
+                                                  │
+                      ┌───────────────────────────┴───────────────────────────┐
+                      ▼                                                       ▼
+        ┌───────────────────────────┐                           ┌───────────────────────────┐
+        │       Cloud Backend       │                           │     Node-RED Dashboard    │
+        │ ─ LLM Plant Diagnostics   │                           │ ─ Real-time Gauges/Charts │
+        │ ─ Live Weather Correlator │                           │ ─ Manual Pump Controls    │
+        │ ─ Time-Series Storage     │                           │ ─ Alert Notifications     │
+        └───────────────────────────┘                           └───────────────────────────┘
+                      │
+                      ▲ (MQTT over TLS / Port 8883)
+                      │
+   ┌──────────────────┴───────────────────────────────────────────────────────┐
+   │                               ESP32 Edge Device                          │
+   │                                                                           │
+   │  Sensors:                            Actuators &amp; Indicators:             │
+   │   • Capacitive Soil Moisture           • 0.96" I2C OLED Display (SSD1306)│
+   │   • DHT22 / BME280 Temp &amp; Humidity     • RGB Status Indicator LED        │
+   │   • LDR Light / Sunlight Sensor        • Mini Water Pump (Relay/MOSFET)  │
+   │   • Water Reservoir Level Sensor                                         │
+   └───────────────────────────────────────────────────────────────────────────┘</pre>
+        </div>
+
+        <!-- MQTT Topic Hierarchy -->
+        <div class="modal-section">
+          <h4 class="modal-section-heading">MQTT Topic Hierarchy (<code>greenpulse/device01/</code>)</h4>
+          <div class="modal-table-wrap">
+            <table class="modal-tech-table">
+              <thead>
+                <tr>
+                  <th>Topic</th>
+                  <th>Direction</th>
+                  <th>Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>greenpulse/device01/sensors</code></td>
+                  <td>ESP32 &#10132; Cloud</td>
+                  <td>Periodic JSON telemetry payload (moisture, temp, humidity, light)</td>
+                </tr>
+                <tr>
+                  <td><code>greenpulse/device01/status</code></td>
+                  <td>ESP32 &#10132; Cloud</td>
+                  <td>Device lifecycle &amp; heartbeat events (online, LWT, IP address)</td>
+                </tr>
+                <tr>
+                  <td><code>greenpulse/device01/care</code></td>
+                  <td>Cloud &#10132; ESP32 / Dashboard</td>
+                  <td>AI-generated plant care recommendations &amp; alerts</td>
+                </tr>
+                <tr>
+                  <td><code>greenpulse/device01/alerts</code></td>
+                  <td>ESP32 / Cloud &#10132; Dashboard</td>
+                  <td>Critical alerts (e.g. low water reservoir, extreme heat)</td>
+                </tr>
+                <tr>
+                  <td><code>greenpulse/device01/watering</code></td>
+                  <td>Cloud / Dashboard &#10132; ESP32</td>
+                  <td>Remote watering command trigger &amp; duration</td>
+                </tr>
+                <tr>
+                  <td><code>greenpulse/device01/query</code></td>
+                  <td>Dashboard &#10132; Cloud</td>
+                  <td>User queries to the AI plant assistant</td>
+                </tr>
+                <tr>
+                  <td><code>greenpulse/device01/response</code></td>
+                  <td>Cloud &#10132; Dashboard</td>
+                  <td>AI plant assistant responses</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3 & 4. Folder Structure & Firmware Architecture -->
+        <div class="modal-section">
+          <h4 class="modal-section-heading">3. Project Folder &amp; ESP32 Firmware Structure</h4>
+          <div class="modal-feature-grid">
+            <div class="modal-feature-card">
+              <h5>Repository Layout</h5>
+              <pre class="modal-diagram-pre">GreenPulse/
+├── firmware/           # ESP32 Arduino/C++ codebase
+│   ├── GreenPulse.ino  # Main entry (setup, loop, timing)
+│   ├── config/
+│   │   └── Config.h    # Pinouts, topics, constants
+│   ├── sensors/
+│   │   ├── SoilMoisture.{h,cpp}
+│   │   ├── TemperatureHumidity.{h,cpp}
+│   │   └── LightSensor.{h,cpp}
+│   ├── display/
+│   │   └── OLEDDisplay.{h,cpp}
+│   ├── indicators/
+│   │   └── RGBIndicator.{h,cpp}
+│   ├── watering/
+│   │   ├── PumpController.{h,cpp}
+│   │   └── WaterLevelSensor.{h,cpp}
+│   └── mqtt/
+│       └── MQTTManager.{h,cpp}
+├── backend/            # Cloud API, LLM &amp; weather
+├── node-red/           # Dashboard flows &amp; UI
+├── documentation/      # Schematics, pinouts, wiring
+├── testing/            # Mock telemetry &amp; scripts
+├── .gitignore          # Protects certs &amp; secrets
+└── README.md           # Project documentation root</pre>
+            </div>
+
+            <div class="modal-feature-card">
+              <h5>Modular Firmware Design</h5>
+              <ul class="project-bullets-small">
+                <li><strong>Centralized <code>Config.h</code>:</strong> Single source of truth for all GPIO pin assignments, I2C addresses, calibration parameters, and MQTT topics.</li>
+                <li><strong>Independent Module Classes:</strong> Each hardware component (sensors, OLED screen, water pump, RGB LED, MQTT manager) is encapsulated in a dedicated C++ class with clean lifecycle interfaces (<code>begin()</code>, <code>read...()</code>, <code>show...()</code>, <code>turnOn()</code>, etc.).</li>
+                <li><strong>Non-Blocking Execution:</strong> Main loop uses <code>millis()</code> timers instead of <code>delay()</code>, maintaining continuous MQTT keepalive while polling sensors on independent intervals.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Planned Development Order -->
+        <div class="modal-section">
+          <h4 class="modal-section-heading">4. Planned Development Roadmap (Phases 1&ndash;10)</h4>
+          <div class="modal-table-wrap">
+            <table class="modal-tech-table">
+              <thead>
+                <tr>
+                  <th>Phase</th>
+                  <th>Milestone</th>
+                  <th>Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Phase 1</td>
+                  <td>Soil Moisture Subsystem</td>
+                  <td>ESP32 + Capacitive Soil Moisture Sensor calibration (ADC reading in air vs wet soil)</td>
+                </tr>
+                <tr>
+                  <td>Phase 2</td>
+                  <td>Environmental Sensors</td>
+                  <td>DHT22 / BME280 temperature &amp; humidity + LDR ambient light sensing</td>
+                </tr>
+                <tr>
+                  <td>Phase 3</td>
+                  <td>Local UI &amp; Visual Feedback</td>
+                  <td>0.96" I2C OLED display telemetry screens + RGB status indicator LED</td>
+                </tr>
+                <tr>
+                  <td>Phase 4</td>
+                  <td>AWS IoT Core &amp; Security</td>
+                  <td>Secure MQTT over TLS (Port 8883) with X.509 device certificates</td>
+                </tr>
+                <tr>
+                  <td>Phase 5</td>
+                  <td>Node-RED Dashboard</td>
+                  <td>Real-time visual monitoring dashboard, manual triggers, and alerting flows</td>
+                </tr>
+                <tr>
+                  <td>Phase 6</td>
+                  <td>Cloud Backend</td>
+                  <td>Cloud ingestion layer, time-series storage, and API services</td>
+                </tr>
+                <tr>
+                  <td>Phase 7</td>
+                  <td>LLM &amp; Weather Integration</td>
+                  <td>AI plant diagnostics model + live weather forecast integration</td>
+                </tr>
+                <tr>
+                  <td>Phase 8</td>
+                  <td>Automated Watering System</td>
+                  <td>Water reservoir sensor + relay/MOSFET mini water pump with dry-run protection</td>
+                </tr>
+                <tr>
+                  <td>Phase 9</td>
+                  <td>End-to-End Integration</td>
+                  <td>Connecting edge telemetry, cloud AI, automated watering, and dashboards</td>
+                </tr>
+                <tr>
+                  <td>Phase 10</td>
+                  <td>Testing &amp; Documentation</td>
+                  <td>Stress testing, calibration guides, hardware schematics, and final docs</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 6 & 7. Build Instructions & Security Notice -->
+        <div class="modal-section">
+          <h4 class="modal-section-heading">5. Build, Upload &amp; Security Practices</h4>
+          <div class="modal-feature-grid">
+            <div class="modal-feature-card">
+              <h5>Arduino IDE Build &amp; Upload</h5>
+              <ol class="modal-steps-list">
+                <li>Open <strong>Arduino IDE</strong> and install the ESP32 Board Package via Board Manager (<code>esp32</code> by Espressif Systems).</li>
+                <li>Select board: <strong>Tools &gt; Board &gt; ESP32 Arduino &gt; ESP32 Dev Module</strong> (or specific ESP32 variant).</li>
+                <li>Choose the COM port under <strong>Tools &gt; Port</strong>, set upload speed (<code>921600</code> or <code>115200</code>) and flash frequency (<code>80MHz</code>).</li>
+                <li>Open <code>firmware/GreenPulse.ino</code>, click <strong>Verify (&#10003;)</strong>, then click <strong>Upload (&#10132;)</strong>.</li>
+                <li>Open the Serial Monitor at <code>115200</code> baud to view system boot logs.</li>
+              </ol>
+            </div>
+
+            <div class="modal-security-callout">
+              <div class="modal-security-title">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>Security Caution</span>
+              </div>
+              <p><strong>NEVER</strong> commit AWS private keys, device certificates, WiFi passwords, or API keys to git.</p>
+              <ul class="project-bullets-small">
+                <li>All certificates (<code>*.pem</code>, <code>*.crt</code>, <code>*.key</code>) and environment files (<code>.env</code>, <code>secrets.h</code>) are excluded via <code>.gitignore</code>.</li>
+                <li>Real credentials are loaded via external secret templates during Phase 4.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Skills Section (Fluid Categorized Layout) -->
   <section id="skills">
     <div class="container">
@@ -910,6 +1210,10 @@
             Cloud &amp; Integrations
           </h3>
           <div class="skill-chips-list">
+            <span class="skill-chip">AWS IoT Core</span>
+            <span class="skill-chip">MQTT / TLS</span>
+            <span class="skill-chip">Node-RED</span>
+            <span class="skill-chip">ESP32 / IoT</span>
             <span class="skill-chip">Supabase</span>
             <span class="skill-chip">Google Gemini AI</span>
             <span class="skill-chip">Cloudinary</span>

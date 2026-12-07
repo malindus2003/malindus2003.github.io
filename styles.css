@@ -2013,6 +2013,7 @@ body.modal-open {
   text-align: left;
   padding: 0.7rem 1rem;
   border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
 }
 
 .modal-tech-table th {
@@ -2030,12 +2031,64 @@ body.modal-open {
   white-space: nowrap;
 }
 
-.modal-tech-table td:last-child {
+.modal-tech-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.modal-diagram-pre {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.48;
+  color: var(--text-primary);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0;
+}
+
+.modal-steps-list {
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.88rem;
   color: var(--text-secondary);
 }
 
-.modal-tech-table tbody tr:last-child td {
-  border-bottom: none;
+.modal-steps-list li strong {
+  color: var(--text-primary);
+}
+
+.modal-security-callout {
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-left: 4px solid #f59e0b;
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+}
+
+.modal-security-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #f59e0b;
+  margin-bottom: 0.5rem;
+}
+
+.modal-security-callout p,
+.modal-security-callout li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.modal-security-callout .project-bullets-small {
+  margin-top: 0.55rem;
+  margin-bottom: 0;
 }
 
 @media (max-width: 768px) {
